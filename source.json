@@ -17,6 +17,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "23",
+          "date": "2026-12-08T05:33:11.781Z",
+          "size": 20609430,
+          "downloadURL": "https://github.com/callsavvys/pipelio-ios/releases/download/v0.1.18-23/Pipelio.ipa",
+          "localizedDescription": "Calls, recordings, tasks and notifications from Pipelio.",
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "22",
           "date": "2026-12-03T16:10:21.165Z",
@@ -96,21 +105,12 @@
           "downloadURL": "https://github.com/callsavvys/pipelio-ios/releases/download/v0.1.9-14/Pipelio.ipa",
           "localizedDescription": "Calls, recordings, tasks and notifications from Pipelio.",
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "13",
-          "date": "2026-11-24T04:40:04.494Z",
-          "size": 16747095,
-          "downloadURL": "https://github.com/callsavvys/pipelio-ios/releases/download/v0.1.8-13/Pipelio.ipa",
-          "localizedDescription": "Calls, recordings, tasks and notifications from Pipelio.",
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "0.1.17",
-      "versionDate": "2026-12-03T16:10:21.165Z",
-      "downloadURL": "https://github.com/callsavvys/pipelio-ios/releases/download/v0.1.17-22/Pipelio.ipa",
-      "size": 20605857
+      "version": "0.1.18",
+      "versionDate": "2026-12-08T05:33:11.781Z",
+      "downloadURL": "https://github.com/callsavvys/pipelio-ios/releases/download/v0.1.18-23/Pipelio.ipa",
+      "size": 20609430
     }
   ],
   "news": []
